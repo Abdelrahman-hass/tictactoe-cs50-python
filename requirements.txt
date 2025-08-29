@@ -1,0 +1,4 @@
+# No third-party packages required.
+# This project uses only Python’s standard library (argparse, random, tkinter).
+# Note: tkinter ships with Python, but if it’s missing on your OS you may need
+# to install the system package (e.g., `sudo apt install python3-tk` on Debian/Ubuntu).
